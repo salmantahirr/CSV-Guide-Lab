@@ -1,0 +1,7 @@
+bad.csv 1 Line 3 — Duplicate SKU
+Line 4 — Use a nonnegative whole quantity
+
+good.csv 0 PASS — inventory format accepted
+
+missing.csv 2 Provide a readable UTF-8 CSV file with valid quoting
+
